@@ -43,8 +43,8 @@
     "pngjs": "^7.0.0"
   },
   "devDependencies": {
-    "@babel/core": "7.29.16",
-    "@babel/preset-env": "7.29.14",
+    "@babel/core": "7.29.17",
+    "@babel/preset-env": "7.29.17",
     "@commitlint/cli": "21.3.0",
     "@commitlint/config-conventional": "21.3.0",
     "@eslint/js": "10.0.1",

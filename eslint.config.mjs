@@ -56,6 +56,17 @@ export default [
       // with a comment each, and a paragraph of concatenated prose — and its fix
       // would pull both out of alignment to satisfy an opinion we never held.
       '@stylistic/indent-binary-ops': 'off',
+      // New in @stylistic 6, where customize swaps the bracket-spacing rules
+      // for it. It allows a list on one line or one item per line, nothing in
+      // between — so it rejects the packed data tables in lib/core and every
+      // test assertion whose message wraps onto its own line. standard never
+      // asked for that. The two rules it replaced that customize did enforce
+      // come back here with the values it gave them. @stylistic marks both
+      // deprecated and prints a notice each run; when a later major drops
+      // them, this is the place to revisit.
+      '@stylistic/list-style': 'off',
+      '@stylistic/array-bracket-spacing': ['error', 'never'],
+      '@stylistic/object-curly-spacing': ['error', 'always'],
 
       // Not in eslint's recommended set, but standard enabled it and it earns its
       // place: a `new RegExp('...')` with a constant pattern is a literal written

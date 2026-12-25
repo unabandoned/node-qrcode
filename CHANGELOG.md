@@ -4,6 +4,13 @@ fixing security vulnerabillities reported by users of snyk and `npm audit` major
 versions of deps were bumped and should only impact development of qrcode.
 
 
+## [1.6.3](https://github.com/unabandoned/node-qrcode/compare/qrcode-v1.6.2...qrcode-v1.6.3) (2026-12-25)
+
+
+### Dependencies & maintenance
+
+* write the kanji pattern with real escapes ([#119](https://github.com/unabandoned/node-qrcode/issues/119)) ([1c719a7](https://github.com/unabandoned/node-qrcode/commit/1c719a71a2fb702c5c55ed48d74292c593e2a129))
+
 ## [1.6.2](https://github.com/unabandoned/node-qrcode/compare/qrcode-v1.6.1...qrcode-v1.6.2) (2026-10-09)
 
 

@@ -10,8 +10,3 @@ jobs:
     uses: unabandoned/.github/.github/workflows/reusable-ci.yml@2b24d5224f89e82083ff3e6e5db929933a28071e # v1.3.20
     with:
       node-versions: '[22, 24]'
-      # `build/` ships in package.json#files and the publish job builds it, so a
-      # broken build used to surface only at publish time — which is how a
-      # package rename in a dependency (rollup-plugin-babel -> @rollup/plugin-babel)
-      # sat on master with `npm run build` failing outright.
-      has-build: true

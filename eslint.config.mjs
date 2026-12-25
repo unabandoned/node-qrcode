@@ -18,7 +18,7 @@ export default [
   {
     // The generated browser bundle, tap's cache, coverage output, and the
     // vendored excanvas shim the example server loads. None of it ours to style.
-    ignores: ['build/**', 'coverage/**', '.tap/**', 'examples/vendors/**']
+    ignores: ['coverage/**', '.tap/**']
   },
 
   js.configs.recommended,
@@ -85,7 +85,7 @@ export default [
 
   {
     // The browser half of the package, and the example server's client code.
-    files: ['lib/browser.js', 'lib/renderer/canvas.js', 'helper/to-sjis-browser.js', 'examples/**/*.js'],
+    files: ['lib/browser.js', 'lib/renderer/canvas.js', 'examples/**/*.js'],
     languageOptions: { globals: { ...globals.browser } }
   },
 

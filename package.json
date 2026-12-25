@@ -20,7 +20,6 @@
   },
   "files": [
     "bin",
-    "build",
     "lib",
     "helper"
   ],
@@ -30,10 +29,7 @@
     "lint": "eslint",
     "pretest": "npm run lint && tap build",
     "test": "node --throw-deprecation test.js && node --test test/bin/qrcode.js",
-    "build": "rollup -c",
-    "browser": "node examples/clientsideserver.js",
-    "prepare": "git config core.hooksPath .githooks || true",
-    "postbuild": "node scripts/verify-bundle.js"
+    "prepare": "git config core.hooksPath .githooks || true"
   },
   "bin": {
     "qrcode": "./bin/qrcode"
@@ -43,23 +39,14 @@
     "pngjs": "^7.0.0"
   },
   "devDependencies": {
-    "@babel/core": "7.29.21",
-    "@babel/preset-env": "7.29.20",
     "@commitlint/cli": "21.3.0",
     "@commitlint/config-conventional": "21.3.0",
     "@eslint/js": "10.0.1",
-    "@rollup/plugin-babel": "7.2.1",
-    "@rollup/plugin-commonjs": "29.1.2",
-    "@rollup/plugin-node-resolve": "16.1.0",
-    "@rollup/plugin-terser": "1.1.0",
     "@stylistic/eslint-plugin": "6.1.0",
     "canvas": "3.2.5",
-    "canvasutil": "0.0.4",
     "eslint": "10.17.0",
-    "express": "5.3.0",
     "globals": "17.15.1",
     "htmlparser2": "12.0.0",
-    "rollup": "5.2.0",
     "sinon": "22.1.0",
     "tap": "21.8.2"
   },
@@ -69,13 +56,6 @@
   },
   "engines": {
     "node": ">=22.12"
-  },
-  "standard": {
-    "ignore": [
-      "build/",
-      "examples/vendors/",
-      "lib/core/regex.js"
-    ]
   },
   "bugs": {
     "url": "https://github.com/unabandoned/node-qrcode/issues"

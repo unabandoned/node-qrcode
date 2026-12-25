@@ -4,6 +4,17 @@ fixing security vulnerabillities reported by users of snyk and `npm audit` major
 versions of deps were bumped and should only impact development of qrcode.
 
 
+## [2.0.0](https://github.com/unabandoned/node-qrcode/compare/qrcode-v1.6.3...qrcode-v2.0.0) (2026-12-25)
+
+
+### ⚠ BREAKING CHANGES
+
+* drop the precompiled browser bundles ([#124](https://github.com/unabandoned/node-qrcode/issues/124))
+
+### Dependencies & maintenance
+
+* drop the precompiled browser bundles ([#124](https://github.com/unabandoned/node-qrcode/issues/124)) ([0c8a7b5](https://github.com/unabandoned/node-qrcode/commit/0c8a7b5a6880c38a5bff0897b8f0de7e805e680d))
+
 ## [1.6.3](https://github.com/unabandoned/node-qrcode/compare/qrcode-v1.6.2...qrcode-v1.6.3) (2026-12-25)
 
 

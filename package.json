@@ -93,13 +93,13 @@
     "minimatch": "^11.0.22",
     "tar": "^8.2.0",
     "test-exclude": {
-      "glob": "^14.0.9"
+      "glob": "^15.0.0"
     },
     "@npmcli/package-json": {
-      "glob": "^14.0.9"
+      "glob": "^15.0.0"
     },
     "cacache": {
-      "glob": "^14.0.9"
+      "glob": "^15.0.0"
     }
   }
 }

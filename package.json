@@ -80,6 +80,9 @@
     },
     "cacache": {
       "glob": "^15.0.0"
-    }
+    },
+    "buffer": "npm:@unabandoned/buffer@^6.0.9",
+    "readable-stream": "npm:@unabandoned/readable-stream@^4.8.6",
+    "string_decoder": "npm:@unabandoned/string_decoder@^1.4.4"
   }
 }

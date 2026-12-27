@@ -83,6 +83,7 @@
     },
     "buffer": "npm:@unabandoned/buffer@^6.0.9",
     "readable-stream": "npm:@unabandoned/readable-stream@^4.8.6",
-    "string_decoder": "npm:@unabandoned/string_decoder@^1.4.4"
+    "string_decoder": "npm:@unabandoned/string_decoder@^1.4.4",
+    "debug": "npm:@unabandoned/debug@^5.0.0"
   }
 }
